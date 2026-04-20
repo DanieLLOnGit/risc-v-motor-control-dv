@@ -1,0 +1,7 @@
+results/waves/*.vcd
+results/logs/*.log
+results/coverage/
+*.ucdb
+*.wlf
+__pycache__/
+*.pyc
